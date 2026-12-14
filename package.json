@@ -1,0 +1,12 @@
+{
+  "name": "bandeut-id-photo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "반듯 — 브라우저 안에서만 처리하는 증명사진 규격 맞춤 도구 (정적 사이트)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "serve": "cd dist && python3 -m http.server 8000"
+  }
+}
